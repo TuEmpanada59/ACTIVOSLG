@@ -1,0 +1,13 @@
+# Datos generados por el ETL (no versionar datos del negocio)
+*.db
+*.sqlite
+reporte_calidad.csv
+
+# Archivos fuente de Excel (contienen información financiera)
+*.xlsx
+*.xlsm
+
+# Python
+__pycache__/
+*.pyc
+.venv/
